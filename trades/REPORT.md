@@ -1,22 +1,22 @@
 # Trade record and performance
 
-Automatically regenerated after every market close. Last updated **23 Dec 2026, 16:05 IST**.
+Automatically regenerated after every market close. Last updated **24 Dec 2026, 16:05 IST**.
 
 
 ## Where it stands
 
-**Down ₹7,572** after charges.
+**Down ₹4,105** after charges.
 
 | Metric | Value | What it means |
 | :--- | ---: | :--- |
-| **XIRR** | **-5.0%** | Annualised return that accounts for *when* each rupee went in. The headline number for a SIP. |
-| CAGR | -0.7% | Annualised growth ignoring contribution timing. Shown for comparison; XIRR is the more honest figure here. |
-| Net P&L after charges | ₹-7,572 | Everything sold, plus what is still held, minus everything bought and all brokerage and taxes. |
-| Gross P&L | ₹-6,060 | The same, before charges. |
+| **XIRR** | **-2.7%** | Annualised return that accounts for *when* each rupee went in. The headline number for a SIP. |
+| CAGR | -0.3% | Annualised growth ignoring contribution timing. Shown for comparison; XIRR is the more honest figure here. |
+| Net P&L after charges | ₹-4,105 | Everything sold, plus what is still held, minus everything bought and all brokerage and taxes. |
+| Gross P&L | ₹-2,593 | The same, before charges. |
 | — of which realised | ₹+29,185 | Locked in by selling, matched FIFO (oldest lots first, as Indian capital-gains treatment assumes). |
-| — of which unrealised | ₹-35,245 | Still on the books, moving with the market. |
+| — of which unrealised | ₹-31,778 | Still on the books, moving with the market. |
 | Charges paid | ₹1,512 | Brokerage, GST, STT, SEBI fees, stamp duty. Known only for trades imported from contract notes. |
-| Currently invested | ₹343,101 | Market value of holdings right now. |
+| Currently invested | ₹346,568 | Market value of holdings right now. |
 | Net deployed | ₹349,160 | Total bought minus total sold. |
 
 ## Activity
@@ -30,7 +30,7 @@ Automatically regenerated after every market close. Last updated **23 Dec 2026, 
 | Distinct ETFs traded | 31 |
 | Total bought | ₹772,651 |
 | Total sold | ₹423,491 |
-| Idle cash | ₹42 |
+| Idle cash | ₹36 |
 
 ## Who placed each order
 
@@ -49,37 +49,37 @@ Attribution comes from the `ordertag` the strategy stamps on every order it plac
 
 | ETF | Trades | Bought | Sold | Held | Value now | Net P&L | Charges |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ITBEES | 40 | ₹105,175 | ₹104,531 | 208 | ₹7,476 | ₹+6,832 | ₹220 |
-| MOREALTY | 33 | ₹71,886 | ₹70,262 | 74 | ₹6,912 | ₹+5,287 | ₹207 |
+| ITBEES | 40 | ₹105,175 | ₹104,531 | 208 | ₹7,311 | ₹+6,667 | ₹220 |
+| MOREALTY | 33 | ₹71,886 | ₹70,262 | 74 | ₹6,795 | ₹+5,170 | ₹207 |
 | TNIDETF | 9 | ₹25,001 | ₹26,775 | — | — | ₹+1,774 | ₹77 |
-| AUTOBEES | 9 | ₹30,679 | ₹25,580 | 23 | ₹6,710 | ₹+1,611 | ₹45 |
-| PSUBNKBEES | 11 | ₹24,536 | ₹18,862 | 66 | ₹6,770 | ₹+1,097 | ₹60 |
+| AUTOBEES | 9 | ₹30,679 | ₹25,580 | 23 | ₹6,654 | ₹+1,555 | ₹45 |
+| PSUBNKBEES | 11 | ₹24,536 | ₹18,862 | 66 | ₹6,798 | ₹+1,124 | ₹60 |
 | CONSUMBEES | 4 | ₹13,190 | ₹14,108 | — | — | ₹+918 | ₹18 |
-| INFRABEES | 6 | ₹10,062 | ₹8,709 | 2 | ₹1,897 | ₹+544 | ₹26 |
-| MOVALUE | 8 | ₹13,405 | ₹10,516 | 31 | ₹3,408 | ₹+520 | ₹47 |
+| INFRABEES | 6 | ₹10,062 | ₹8,709 | 2 | ₹1,910 | ₹+557 | ₹26 |
+| MOVALUE | 8 | ₹13,405 | ₹10,516 | 31 | ₹3,411 | ₹+522 | ₹47 |
 | MODEFENCE | 2 | ₹6,939 | ₹7,424 | — | — | ₹+484 | ₹9 |
-| MIDCAP | 3 | ₹9,771 | ₹3,099 | 392 | ₹7,146 | ₹+474 | ₹22 |
 | HEALTHY | 6 | ₹6,633 | ₹7,083 | — | — | ₹+450 | ₹26 |
+| MIDCAP | 3 | ₹9,771 | ₹3,099 | 392 | ₹7,080 | ₹+408 | ₹22 |
 | BFSI | 2 | ₹5,284 | ₹5,662 | — | — | ₹+378 | ₹7 |
 | MIDSMALL | 4 | ₹5,441 | ₹5,803 | — | — | ₹+362 | ₹19 |
 | PVTBANIETF | 3 | ₹5,317 | ₹5,651 | — | — | ₹+335 | ₹7 |
 | PHARMABEES | 2 | ₹4,506 | ₹4,803 | — | — | ₹+297 | ₹13 |
-| HDFCSML250 | 3 | ₹8,039 | ₹732 | 42 | ₹7,599 | ₹+292 | ₹16 |
 | METALIETF | 3 | ₹13,611 | ₹7,192 | 583 | ₹6,699 | ₹+280 | ₹9 |
-| ALPHA | 10 | ₹8,503 | ₹1,611 | 137 | ₹7,064 | ₹+173 | ₹35 |
+| HDFCSML250 | 3 | ₹8,039 | ₹732 | 42 | ₹7,574 | ₹+267 | ₹16 |
+| ALPHA | 10 | ₹8,503 | ₹1,611 | 137 | ₹7,087 | ₹+196 | ₹35 |
 | SMALLCAP | 4 | ₹2,017 | ₹2,154 | — | — | ₹+137 | ₹18 |
 | MON100 | 3 | ₹1,178 | ₹1,297 | — | — | ₹+119 | ₹6 |
 | MAFANG | 3 | ₹1,331 | ₹1,438 | — | — | ₹+107 | ₹6 |
-| FMCGIETF | 5 | ₹21,391 | ₹0 | 412 | ₹21,494 | ₹+103 | ₹37 |
 | MOM30IETF | 1 | ₹5,199 | ₹0 | 166 | ₹5,088 | ₹-111 | ₹7 |
-| ICICIB22 | 2 | ₹8,815 | ₹0 | 74 | ₹8,679 | ₹-136 | ₹14 |
-| COMMOIETF | 2 | ₹10,394 | ₹0 | 106 | ₹9,742 | ₹-652 | ₹7 |
-| GOLDBEES | 12 | ₹24,313 | ₹10,258 | 126 | ₹12,809 | ₹-1,246 | ₹63 |
+| ICICIB22 | 2 | ₹8,815 | ₹0 | 74 | ₹8,628 | ₹-187 | ₹14 |
+| FMCGIETF | 5 | ₹21,391 | ₹0 | 412 | ₹21,152 | ₹-239 | ₹37 |
+| COMMOIETF | 2 | ₹10,394 | ₹0 | 106 | ₹9,826 | ₹-568 | ₹7 |
+| GOLDBEES | 12 | ₹24,313 | ₹10,258 | 126 | ₹12,954 | ₹-1,101 | ₹63 |
 | NETFSDL26 | 1 | ₹1,487 | ₹0 | — | — | ₹-1,487 | ₹6 |
-| CPSEETF | 10 | ₹34,926 | ₹690 | 357 | ₹32,494 | ₹-1,742 | ₹64 |
-| HNGSNGBEES | 12 | ₹33,806 | ₹4,755 | 61 | ₹25,902 | ₹-3,149 | ₹69 |
+| CPSEETF | 10 | ₹34,926 | ₹690 | 357 | ₹32,291 | ₹-1,945 | ₹64 |
+| HNGSNGBEES | 12 | ₹33,806 | ₹4,755 | 61 | ₹25,829 | ₹-3,222 | ₹69 |
 | MOM100 | 3 | ₹6,970 | ₹0 | — | — | ₹-6,970 | ₹9 |
-| SILVERBEES | 63 | ₹252,846 | ₹74,495 | 1152 | ₹158,216 | ₹-20,135 | ₹277 |
+| SILVERBEES | 63 | ₹252,846 | ₹74,495 | 1152 | ₹162,490 | ₹-15,862 | ₹277 |
 
 ## Last 25 filled trades
 
