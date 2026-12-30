@@ -1,36 +1,36 @@
 # Trade record and performance
 
-Automatically regenerated after every market close. Last updated **29 Dec 2026, 16:05 IST**.
+Automatically regenerated after every market close. Last updated **30 Dec 2026, 16:05 IST**.
 
 
 ## Where it stands
 
-**Down ₹4,022** after charges.
+**Down ₹10,234** after charges.
 
 | Metric | Value | What it means |
 | :--- | ---: | :--- |
-| **XIRR** | **-2.5%** | Annualised return that accounts for *when* each rupee went in. The headline number for a SIP. |
-| CAGR | -0.3% | Annualised growth ignoring contribution timing. Shown for comparison; XIRR is the more honest figure here. |
-| Net P&L after charges | ₹-4,022 | Everything sold, plus what is still held, minus everything bought and all brokerage and taxes. |
-| Gross P&L | ₹-2,510 | The same, before charges. |
+| **XIRR** | **-6.5%** | Annualised return that accounts for *when* each rupee went in. The headline number for a SIP. |
+| CAGR | -1.0% | Annualised growth ignoring contribution timing. Shown for comparison; XIRR is the more honest figure here. |
+| Net P&L after charges | ₹-10,234 | Everything sold, plus what is still held, minus everything bought and all brokerage and taxes. |
+| Gross P&L | ₹-8,722 | The same, before charges. |
 | — of which realised | ₹+29,185 | Locked in by selling, matched FIFO (oldest lots first, as Indian capital-gains treatment assumes). |
-| — of which unrealised | ₹-31,695 | Still on the books, moving with the market. |
+| — of which unrealised | ₹-37,907 | Still on the books, moving with the market. |
 | Charges paid | ₹1,512 | Brokerage, GST, STT, SEBI fees, stamp duty. Known only for trades imported from contract notes. |
-| Currently invested | ₹346,651 | Market value of holdings right now. |
-| Net deployed | ₹349,160 | Total bought minus total sold. |
+| Currently invested | ₹340,472 | Market value of holdings right now. |
+| Net deployed | ₹349,194 | Total bought minus total sold. |
 
 ## Activity
 
 |  | Value |
 | :--- | ---: |
-| Period covered | 2025-10-29 → 2026-12-23 |
-| Filled orders | 279 |
+| Period covered | 2025-10-29 → 2026-12-30 |
+| Filled orders | 280 |
 | Cancelled or rejected | 1 |
 | Charge-only lines | 16 |
 | Distinct ETFs traded | 31 |
-| Total bought | ₹772,651 |
+| Total bought | ₹772,685 |
 | Total sold | ₹423,491 |
-| Idle cash | ₹36 |
+| Idle cash | ₹3 |
 
 ## Who placed each order
 
@@ -39,7 +39,7 @@ Attribution comes from the `ordertag` the strategy stamps on every order it plac
 | Source | Orders |
 | :--- | ---: |
 | Imported from broker statements | 258 |
-| Strategy — daily buy | 28 |
+| Strategy — daily buy | 29 |
 | Manual (placed in the app) | 9 |
 | Strategy — stop-loss sell | 2 |
 
@@ -49,42 +49,43 @@ Attribution comes from the `ordertag` the strategy stamps on every order it plac
 
 | ETF | Trades | Bought | Sold | Held | Value now | Net P&L | Charges |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ITBEES | 40 | ₹105,175 | ₹104,531 | 208 | ₹7,307 | ₹+6,663 | ₹220 |
-| MOREALTY | 33 | ₹71,886 | ₹70,262 | 74 | ₹6,772 | ₹+5,148 | ₹207 |
+| ITBEES | 40 | ₹105,175 | ₹104,531 | 208 | ₹7,405 | ₹+6,761 | ₹220 |
+| MOREALTY | 33 | ₹71,886 | ₹70,262 | 74 | ₹6,918 | ₹+5,293 | ₹207 |
 | TNIDETF | 9 | ₹25,001 | ₹26,775 | — | — | ₹+1,774 | ₹77 |
-| AUTOBEES | 9 | ₹30,679 | ₹25,580 | 23 | ₹6,645 | ₹+1,546 | ₹45 |
-| PSUBNKBEES | 11 | ₹24,536 | ₹18,862 | 66 | ₹6,673 | ₹+1,000 | ₹60 |
+| AUTOBEES | 9 | ₹30,679 | ₹25,580 | 23 | ₹6,608 | ₹+1,509 | ₹45 |
+| PSUBNKBEES | 11 | ₹24,536 | ₹18,862 | 66 | ₹6,667 | ₹+994 | ₹60 |
 | CONSUMBEES | 4 | ₹13,190 | ₹14,108 | — | — | ₹+918 | ₹18 |
-| INFRABEES | 6 | ₹10,062 | ₹8,709 | 2 | ₹1,884 | ₹+531 | ₹26 |
-| MOVALUE | 8 | ₹13,405 | ₹10,516 | 31 | ₹3,381 | ₹+492 | ₹47 |
+| INFRABEES | 6 | ₹10,062 | ₹8,709 | 2 | ₹1,868 | ₹+515 | ₹26 |
 | MODEFENCE | 2 | ₹6,939 | ₹7,424 | — | — | ₹+484 | ₹9 |
+| MOVALUE | 8 | ₹13,405 | ₹10,516 | 31 | ₹3,368 | ₹+479 | ₹47 |
 | HEALTHY | 6 | ₹6,633 | ₹7,083 | — | — | ₹+450 | ₹26 |
-| MIDCAP | 3 | ₹9,771 | ₹3,099 | 392 | ₹7,076 | ₹+404 | ₹22 |
+| MIDCAP | 3 | ₹9,771 | ₹3,099 | 392 | ₹7,056 | ₹+384 | ₹22 |
 | BFSI | 2 | ₹5,284 | ₹5,662 | — | — | ₹+378 | ₹7 |
 | MIDSMALL | 4 | ₹5,441 | ₹5,803 | — | — | ₹+362 | ₹19 |
 | PVTBANIETF | 3 | ₹5,317 | ₹5,651 | — | — | ₹+335 | ₹7 |
 | PHARMABEES | 2 | ₹4,506 | ₹4,803 | — | — | ₹+297 | ₹13 |
-| METALIETF | 3 | ₹13,611 | ₹7,192 | 583 | ₹6,646 | ₹+228 | ₹9 |
-| HDFCSML250 | 3 | ₹8,039 | ₹732 | 42 | ₹7,514 | ₹+207 | ₹16 |
 | SMALLCAP | 4 | ₹2,017 | ₹2,154 | — | — | ₹+137 | ₹18 |
 | MON100 | 3 | ₹1,178 | ₹1,297 | — | — | ₹+119 | ₹6 |
+| HDFCSML250 | 3 | ₹8,039 | ₹732 | 42 | ₹7,419 | ₹+113 | ₹16 |
 | MAFANG | 3 | ₹1,331 | ₹1,438 | — | — | ₹+107 | ₹6 |
-| ALPHA | 10 | ₹8,503 | ₹1,611 | 137 | ₹6,971 | ₹+79 | ₹35 |
-| MOM30IETF | 1 | ₹5,199 | ₹0 | 166 | ₹5,043 | ₹-156 | ₹7 |
-| ICICIB22 | 2 | ₹8,815 | ₹0 | 74 | ₹8,557 | ₹-258 | ₹14 |
-| FMCGIETF | 5 | ₹21,391 | ₹0 | 412 | ₹21,049 | ₹-342 | ₹37 |
-| COMMOIETF | 2 | ₹10,394 | ₹0 | 106 | ₹9,748 | ₹-647 | ₹7 |
-| GOLDBEES | 12 | ₹24,313 | ₹10,258 | 126 | ₹12,918 | ₹-1,137 | ₹63 |
+| METALIETF | 4 | ₹13,644 | ₹7,192 | 586 | ₹6,557 | ₹+105 | ₹9 |
+| ALPHA | 10 | ₹8,503 | ₹1,611 | 137 | ₹6,821 | ₹-70 | ₹35 |
+| MOM30IETF | 1 | ₹5,199 | ₹0 | 166 | ₹5,018 | ₹-181 | ₹7 |
+| ICICIB22 | 2 | ₹8,815 | ₹0 | 74 | ₹8,511 | ₹-304 | ₹14 |
+| FMCGIETF | 5 | ₹21,391 | ₹0 | 412 | ₹20,905 | ₹-486 | ₹37 |
+| COMMOIETF | 2 | ₹10,394 | ₹0 | 106 | ₹9,688 | ₹-706 | ₹7 |
+| GOLDBEES | 12 | ₹24,313 | ₹10,258 | 126 | ₹12,732 | ₹-1,323 | ₹63 |
 | NETFSDL26 | 1 | ₹1,487 | ₹0 | — | — | ₹-1,487 | ₹6 |
-| CPSEETF | 10 | ₹34,926 | ₹690 | 357 | ₹32,041 | ₹-2,195 | ₹64 |
-| HNGSNGBEES | 12 | ₹33,806 | ₹4,755 | 61 | ₹25,889 | ₹-3,162 | ₹69 |
+| CPSEETF | 10 | ₹34,926 | ₹690 | 357 | ₹31,755 | ₹-2,481 | ₹64 |
+| HNGSNGBEES | 12 | ₹33,806 | ₹4,755 | 61 | ₹25,749 | ₹-3,302 | ₹69 |
 | MOM100 | 3 | ₹6,970 | ₹0 | — | — | ₹-6,970 | ₹9 |
-| SILVERBEES | 63 | ₹252,846 | ₹74,495 | 1152 | ₹163,596 | ₹-14,756 | ₹277 |
+| SILVERBEES | 63 | ₹252,846 | ₹74,495 | 1152 | ₹158,504 | ₹-19,847 | ₹277 |
 
 ## Last 25 filled trades
 
 | Date | ETF | Side | Qty | Price | Value | Source |
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- |
+| 2026-12-30 | METALIETF | BUY | 3 | 11.15 | ₹33 | Strategy Buy |
 | 2026-12-23 | SILVERBEES | BUY | 3 | 137.33 | ₹412 | Strategy Buy |
 | 2026-12-22 | SILVERBEES | BUY | 53 | 137.09 | ₹7,266 | Strategy Buy |
 | 2026-12-21 | SILVERBEES | BUY | 52 | 140.91 | ₹7,327 | Strategy Buy |
@@ -109,7 +110,6 @@ Attribution comes from the `ordertag` the strategy stamps on every order it plac
 | 2026-11-25 | SILVERBEES | BUY | 46 | 140.81 | ₹6,477 | Strategy Buy |
 | 2026-11-23 | SILVERBEES | BUY | 46 | 146.53 | ₹6,740 | Strategy Buy |
 | 2026-11-20 | SILVERBEES | BUY | 46 | 146.14 | ₹6,722 | Strategy Buy |
-| 2026-11-19 | SILVERBEES | BUY | 45 | 152.70 | ₹6,872 | Strategy Buy |
 
 ## How to read this
 
@@ -139,4 +139,4 @@ charges and the true figure is slightly higher.
 ---
 
 *Generated by `trade_logger.py`. Source of truth is
-[`trades/trades.csv`](trades.csv) — 297 order rows.*
+[`trades/trades.csv`](trades.csv) — 298 order rows.*
